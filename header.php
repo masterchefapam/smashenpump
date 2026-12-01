@@ -48,13 +48,14 @@
       </nav>
 
      <!-- RIGHT CTA BUTTON -->
-      <div class="hidden md:flex items-center">
+      <div class=" md:flex items-center">
         <button onclick="openModal('Book a Court')" class="px-6 py-2.5 rounded-full bg-teal-400 border border-teal-400 text-slate-950 text-xs sm:text-sm font-bold tracking-wider uppercase transition-all duration-300 shadow-[0_0_20px_rgba(45,212,191,0.6)] animate-pulse hover:bg-teal-300 hover:shadow-[0_0_25px_rgba(45,212,191,0.9)]">
           Book a Court
         </button>
       </div>
 
       <!-- MOBILE MENU BUTTON -->
+       
       <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
         <svg id="menu-icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
