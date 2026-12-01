@@ -4,8 +4,6 @@
  */
 get_header(); ?>
 
-
-
   <!-- HERO SECTION -->
   <section id="home" class="relative w-full min-h-screen flex items-center justify-start overflow-hidden pt-20">
     
@@ -27,8 +25,8 @@ get_header(); ?>
       
       <div class="max-w-2xl space-y-6">
         <!-- Main Headline -->
-        <h1 class="font-display font-black text-4xl sm:text-6xl md:text-7xl lg:text-8xl  text-white uppercase leading-[0.95] drop-shadow-md">
-          UNLEASHHHg <br/>YOUR
+        <h1 class="font-display font-black text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white uppercase leading-[0.95] drop-shadow-md">
+          UNLEASH <br/>YOUR
           <span class="text-white">PADDLE PASSION</span>
         </h1>
 
@@ -40,10 +38,10 @@ get_header(); ?>
         <!-- Primary CTA Button -->
         <div class="pt-4">
           <div class="hidden md:flex items-center">
-        <button onclick="openModal('Book a Court')" class="px-6 py-2.5 rounded-full bg-slate-300/20 backdrop-blur-md border border-slate-300/40 hover:bg-teal-400 hover:border-teal-400 hover:text-slate-950 text-white text-xs sm:text-sm font-bold tracking-wider uppercase transition-all duration-300 shadow-lg hover:shadow-teal-400/30">
-          Book a Court
-        </button>
-      </div
+            <button onclick="openModal('Book a Court')" class="px-6 py-2.5 rounded-full bg-slate-300/20 backdrop-blur-md border border-slate-300/40 hover:bg-teal-400 hover:border-teal-400 hover:text-slate-950 text-white text-xs sm:text-sm font-bold tracking-wider uppercase transition-all duration-300 shadow-lg hover:shadow-teal-400/30">
+              Book a Court
+            </button>
+          </div>
         </div>
       </div>
     </div>
