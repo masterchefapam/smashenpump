@@ -1,0 +1,88 @@
+/*
+Theme Name: Smash En Pump
+Theme URI: https://smashenpump.com
+Author: Custom Theme Generator
+Author URI: https://smashenpump.com
+Description: Premier Urban Pickleball & Paddle Court Custom Theme built with Tailwind CSS.
+Version: 1.0.0
+Text Domain: smash-en-pump
+*/
+
+@keyframes textWave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.wave-letter {
+  animation: textWave 2s ease-in-out infinite;
+}
+
+/* Pause wave effect slightly on hover for a neat interactive touch */
+.wave-letter:hover {
+  animation-play-state: paused;
+  color: #38bdf8;
+}
+
+    /* Custom Scroll Bar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 4px;
+    }
+    
+    /* Subtle pulsing keyframe for scroll indicator */
+    @keyframes bounceSlow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+    .animate-bounce-slow {
+      animation: bounceSlow 2s infinite ease-in-out;
+    }
+
+    /* Modal Backdrop Blur */
+    .glass-modal {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+    }
+
+    .myLogo {
+        width: 80px;
+        height: auto;
+        margin-top: 40px;
+    }
+  
+
+/* Off-Canvas Side Drawer Mobile Menu */
+#mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px; /* Adjust drawer width as needed */
+  height: 100vh;
+  z-index: 50;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: block !important;
+}
+
+/* Hidden state: Pushed off-screen to the right */
+#mobile-menu.hidden {
+  transform: translateX(100%);
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* Visible state: Slid back into view */
+#mobile-menu:not(.hidden) {
+  transform: translateX(0);
+  pointer-events: auto;
+  visibility: visible;
+}
