@@ -28,7 +28,7 @@ get_header(); ?>
       <div class="max-w-2xl space-y-6">
         <!-- Main Headline -->
         <h1 class="font-display font-black text-4xl sm:text-6xl md:text-7xl lg:text-8xl  text-white uppercase leading-[0.95] drop-shadow-md">
-          UNLEASHHHH <br/>YOUR
+          UNLEASHHHg <br/>YOUR
           <span class="text-white">PADDLE PASSION</span>
         </h1>
 
