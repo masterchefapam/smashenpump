@@ -20,7 +20,7 @@
       </a>
 
  <!-- DESKTOP NAVIGATION LINKS (Dynamic from WordPress Menu) -->
-      <nav class="md:flex items-center gap-8 text-sm font-medium text-slate-200">
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
         <?php
         $menu_locations = get_nav_menu_locations();
         if ( isset( $menu_locations['primary'] ) ) {
